@@ -12,7 +12,7 @@ const ossaturePhotos = [
   { file: 17, caption: "Le dessin des fermes sous le toit" },
   { file: 7, caption: "L’espace intérieur se précise" },
   { file: 29, caption: "Lumière et charpente à l’intérieur" },
-  { file: 10, caption: "La structure du débord de toit" },
+  { file: 10, caption: "La terrasse vue par dessous" },
   { file: 5, caption: "Pose de la couverture en tuiles" },
   { file: 8, caption: "Détail de la rive et des tuiles" },
   { file: 6, caption: "La toiture couvre la maison" },
