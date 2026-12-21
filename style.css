@@ -1,3 +1,17 @@
+/* Devis et téléphone */
+body section#contact.contact {display:grid!important;grid-template-columns:minmax(180px,1fr) minmax(0,2fr)!important;grid-template-rows:auto auto auto auto!important;gap:16px 28px!important;align-items:start!important;}
+body section#contact.contact > .section-index {grid-column:1 / -1!important;grid-row:1!important;}
+body section#contact.contact > .contact-heading {grid-column:1 / -1!important;grid-row:2!important;}
+body section#contact.contact > .contact-note {grid-column:1!important;grid-row:3!important;max-width:290px!important;width:100%!important;margin:0!important;padding:0!important;}
+body section#contact.contact > .contact-actions {grid-column:2!important;grid-row:3!important;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch;}
+body section#contact.contact .contact-actions > .quote-card,body section#contact.contact .contact-actions > .phone-card {position:static!important;grid-column:auto!important;grid-row:auto!important;min-width:0;padding:20px!important;border:1px solid #806c48;border-radius:12px;background:linear-gradient(135deg,#302b24,#22211e);color:#e8dfd0;}
+body section#contact.contact .contact-actions h3 {font-size:clamp(20px,2.4vw,32px);line-height:1.2;margin:8px 0 12px;}
+body section#contact.contact .quote-link {color:#ebc987;text-decoration:underline;text-underline-offset:4px;}
+body section#contact.contact .quote-card p,body section#contact.contact .phone-card p {margin:0 0 10px;line-height:1.5;}
+body section#contact.contact .phone-card .quote-phone {display:inline-block;width:auto;padding:8px 0;margin:0;background:transparent;color:#ebc987;font-size:clamp(18px,2vw,26px);font-weight:800;line-height:1.35;overflow-wrap:anywhere;}
+body section#contact.contact > .contact-address {grid-column:1 / -1!important;grid-row:4!important;font-style:normal;color:#d3c7b5;font-size:14px;}
+@media(max-width:900px){body section#contact.contact{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto!important;}body section#contact.contact > .contact-note{grid-column:1!important;grid-row:3!important;}body section#contact.contact > .contact-actions{grid-column:1!important;grid-row:4!important;}body section#contact.contact > .contact-address{grid-column:1!important;grid-row:5!important;}}
+@media(max-width:480px){body section#contact.contact > .contact-actions{grid-template-columns:minmax(0,1fr);}}
 /* Cartes contact sur écran moyen */
 @media (min-width:560px) and (max-width:760px){
 body section#contact.contact{grid-template-columns:minmax(150px,.8fr) minmax(0,1.4fr)!important;grid-template-rows:auto auto auto!important;gap:14px 18px!important;}
