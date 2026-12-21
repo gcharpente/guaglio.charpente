@@ -1,3 +1,16 @@
+/* Typographie de navigation et des détails */
+body header.site-header nav {font-family:"Manrope",Arial,sans-serif;font-size:clamp(13px,1.05vw,16px);font-weight:700;letter-spacing:.015em;gap:clamp(12px,2.4vw,36px);}
+body header.site-header nav a {position:relative;padding:9px 0;color:#e9e3d6;text-decoration:none;transition:color .2s;}
+body header.site-header nav a::after {content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;background:#d2b37f;transform:scaleX(0);transform-origin:left;transition:transform .2s;}
+body header.site-header nav a:hover,body header.site-header nav a:focus-visible {color:#ebc987;}
+body header.site-header nav a:hover::after,body header.site-header nav a:focus-visible::after {transform:scaleX(1);}
+body .eyebrow,body .section-index,body .project-label,body .project-index,body .hours-label,body .project-bottom small {font-family:"Manrope",Arial,sans-serif;font-weight:700;font-size:clamp(11px,.85vw,13px);letter-spacing:.09em;line-height:1.55;}
+body .hero-copy,body .desc,body .intro-body>p:last-child,body .quote-card p:not(.eyebrow) {font-family:"DM Sans",Arial,sans-serif;font-size:clamp(15px,1.1vw,18px);line-height:1.7;}
+body .hero-note,body .gallery-footnote,body footer,body .contact-address {font-family:"Manrope",Arial,sans-serif;font-size:13px;font-weight:600;line-height:1.65;letter-spacing:.015em;}
+body .cta,body .project-bottom b {font-family:"Manrope",Arial,sans-serif;font-size:13px;font-weight:700;letter-spacing:.025em;}
+body .hours-days {font-family:"DM Sans",Arial,sans-serif;}
+@media(max-width:600px){body header.site-header nav{font-size:12px;gap:12px;}body header.site-header{flex-wrap:wrap;height:auto;min-height:72px;padding:12px 5vw;gap:8px 14px;}body .hero-note,body .gallery-footnote,body footer,body .contact-address{font-size:12px;}}
+@media(max-width:380px){body header.site-header nav{font-size:11px;gap:10px;}}
 /* Disposition finale du contact */
 body main section#contact.contact {display:grid!important;grid-template-columns:minmax(160px, .7fr) minmax(0, 2fr)!important;grid-template-rows:auto!important;gap:16px 22px!important;align-items:start!important;}
 body main section#contact.contact > .section-index {grid-area:1 / 1 / 2 / -1!important;}
