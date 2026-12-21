@@ -305,3 +305,33 @@ footer { display: flex; align-items: center; justify-content: space-between; gap
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
+
+/* Présentation des réalisations */
+.gallery {background:#f1eee6;color:#242821;padding-top:clamp(64px,7vw,112px);padding-bottom:clamp(64px,7vw,112px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:stretch}
+.gallery-heading,.gallery-footnote {grid-column:1/-1}
+.gallery-heading {margin-bottom:20px;grid-template-columns:1fr 3fr;gap:32px}
+.gallery .section-index,.gallery .desc,.gallery .gallery-footnote {color:#625e54}
+.gallery .eyebrow {color:#88643a}
+.gallery h2,.intro h2,.contact h2 {text-transform:none;letter-spacing:-.055em}
+.gallery .project-card {width:100%;max-width:none;min-height:0;margin:0;display:flex;flex-direction:column;border:1px solid #d6cdbd;border-radius:12px;background:#faf7ef;color:#242821;box-shadow:0 6px 20px #3125140b;isolation:auto;overflow:hidden}
+.gallery .project-card>img,.gallery .comparison-images {position:relative;inset:auto;z-index:auto;width:100%;height:auto;aspect-ratio:1.9;object-fit:cover;overflow:hidden}
+.gallery .comparison-images img {display:block;position:absolute;inset:0}
+.gallery .project-shade {display:none}
+.gallery .project-index {top:14px;right:14px;background:#20231fdd;border-radius:20px;padding:5px 10px;color:#fff9ec}
+.gallery .comparison-images i {top:12px;left:12px;border-radius:20px}
+.gallery .project-overlay {position:static;display:flex;flex:1;align-items:flex-start;padding:clamp(18px,2.2vw,30px);justify-content:flex-start}
+.gallery .project-label {color:#856237;font-size:11px;margin-bottom:8px}
+.gallery .project-overlay strong {font-size:clamp(23px,2.3vw,34px);line-height:1.13}
+.gallery .project-bottom {margin-top:auto;padding-top:20px;align-items:center}
+.gallery .project-bottom small {color:#625e54;flex:1 1 130px;font-size:10px}
+.gallery .project-bottom b {background:transparent;color:#70502b;padding:0;gap:7px;white-space:normal}
+.gallery .project-card:hover,.gallery .project-card:focus-visible {border-color:#a88a5d;box-shadow:0 10px 24px #31251420}
+.gallery-footnote {margin:4px 0 0}
+.site-header {border-bottom:1px solid #ffffff16}
+.hero {min-height:clamp(440px,52vw,650px)}
+.hero h1 {text-transform:none;letter-spacing:-.06em}
+.hero-note {background:#20231f91;padding:7px 12px;border-radius:20px}
+.cta {border-radius:5px}
+.intro {padding-top:clamp(60px,7vw,110px);padding-bottom:clamp(64px,7vw,110px)}
+.contact .contact-actions > div,.contact .hours-card {border-radius:10px;box-shadow:none}
+@media(max-width:760px){.gallery{grid-template-columns:minmax(0,1fr);gap:16px}.gallery-heading{grid-template-columns:1fr;gap:12px;margin-bottom:10px}.gallery .project-card>img,.gallery .comparison-images{aspect-ratio:1.8}.gallery .project-bottom{flex-direction:row;align-items:center;margin-top:auto}.hero{min-height:460px}.hero-note{max-width:90%;font-size:11px}}
