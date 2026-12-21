@@ -46,6 +46,7 @@ const auventPhotos = [
 {file:'IMG-20261221-WA0000.jpg',caption:'Auvent en bois terminé — vue de trois quarts'},
 {file:'IMG-20261221-WA0001.jpg',caption:'Auvent couvert de tuiles — vue de façade'}
 ];
+const extensionPhotos = [{"file":"20261030_102248.jpg","caption":"Avant — façade en pierre et terrasse existante"},{"file":"20261030_102238.jpg","caption":"Avant — vue de face"},{"file":"image-1792591770536.jpg","caption":"Croquis et relevés du projet"},{"file":"20261028_170811.jpg","caption":"Préparation des assemblages à l’atelier"},{"file":"20261103_113826.jpg","caption":"Installation des échafaudages"},{"file":"20261106_122954.jpg","caption":"Levage des premiers poteaux et poutres"},{"file":"20261109_130205.jpg","caption":"La charpente prend forme"},{"file":"20261109_145122.jpg","caption":"Mise en place des éléments de toiture"},{"file":"20261109_151612.jpg","caption":"Pose des chevrons"},{"file":"20261110_153625.jpg","caption":"Le voligeage vu de dessous"},{"file":"20261110_162214.jpg","caption":"Lattes et préparation de la couverture"},{"file":"image-1795006888288.jpg","caption":"La couverture se termine"},{"file":"20261118_171037.jpg","caption":"Préparation des finitions"},{"file":"20261119_163656.jpg","caption":"Membrane et contre-lattage"},{"file":"20261125_164123.jpg","caption":"Pose des finitions en bois"},{"file":"20261125_164148.jpg","caption":"La structure achevée vue de dessous"},{"file":"20261127_125026.jpg","caption":"Après — extension en bois terminée"}];
 let current=0, photos=ossaturePhotos, lastTrigger=null;
 const box=document.querySelector('#lightbox'), large=document.querySelector('#large'), counter=document.querySelector('#counter'), caption=document.querySelector('#caption'), closeButton=document.querySelector('.close');
 function show(index){current=(index+photos.length)%photos.length; const photo=photos[current]; large.src=typeof photo.file==='number'?'chantier-'+String(photo.file).padStart(2,'0')+'.jpg':photo.file; large.alt=photo.caption; caption.textContent=photo.caption; counter.textContent=String(current+1).padStart(2,'0')+' / '+String(photos.length).padStart(2,'0');}
@@ -54,6 +55,7 @@ document.querySelector('#open-gallery').addEventListener('click',e=>openGallery(
 document.querySelector('#open-renovation').addEventListener('click',e=>openGallery(e.currentTarget,renovationPhotos));
 document.querySelector('#open-terrasse').addEventListener('click',e=>openGallery(e.currentTarget,terrassePhotos));
 document.querySelector('#open-auvent')?.addEventListener('click',e=>openGallery(e.currentTarget,auventPhotos));
+document.querySelector('#open-extension')?.addEventListener('click',e=>openGallery(e.currentTarget,extensionPhotos));
 function close(){box.classList.remove('open');box.setAttribute('aria-hidden','true');if(lastTrigger)lastTrigger.focus();}
 closeButton.addEventListener('click',close);
 document.querySelector('.prev').addEventListener('click',()=>show(current-1));
