@@ -1,13 +1,13 @@
-// Ordre chronologique éditorial : fondations, atelier, montage, couverture, finitions.
+// Ordre du chantier : dalle, atelier, montage, couverture et finitions.
 const ossaturePhotos = [
   { file: 23, caption: "La dalle — le chantier commence" },
   { file: 1, caption: "À l’atelier — préparation de la charpente" },
   { file: 22, caption: "Le façonnage des assemblages" },
+  { file: 20, caption: "Ajustement des pièces de bois" },
   { file: 21, caption: "Les premiers murs prennent place" },
   { file: 2, caption: "Levage des panneaux sur la dalle" },
   { file: 3, caption: "L’ossature se dessine" },
   { file: 19, caption: "Mise en place d’une ferme traditionnelle" },
-  { file: 20, caption: "Ajustement des pièces de bois" },
   { file: 4, caption: "La charpente apparente à l’intérieur" },
   { file: 17, caption: "Le dessin des fermes sous le toit" },
   { file: 7, caption: "L’espace intérieur se précise" },
@@ -16,7 +16,6 @@ const ossaturePhotos = [
   { file: 5, caption: "Pose de la couverture en tuiles" },
   { file: 8, caption: "Détail de la rive et des tuiles" },
   { file: 6, caption: "La toiture couvre la maison" },
-  { file: 16, caption: "Finition du faîtage" },
   { file: 9, caption: "Préparation du porche couvert" },
   { file: 11, caption: "Le porche et sa charpente" },
   { file: 28, caption: "Le bardage habille les façades" },
@@ -53,10 +52,10 @@ const closeButton = document.querySelector(".close");
 function show(index) {
   current = (index + photos.length) % photos.length;
   const photo = photos[current];
-  large.src = typeof photo.file === "number" ? `chantier-${String(photo.file).padStart(2, "0")}.jpg` : photo.file;
+  large.src = typeof photo.file === "number" ? "chantier-" + String(photo.file).padStart(2, "0") + ".jpg" : photo.file;
   large.alt = photo.caption;
   caption.textContent = photo.caption;
-  counter.textContent = `${String(current + 1).padStart(2, "0")} / ${String(photos.length).padStart(2, "0")}`;
+  counter.textContent = String(current + 1).padStart(2, "0") + " / " + String(photos.length).padStart(2, "0");
 }
 
 function openGallery(trigger, items) {
