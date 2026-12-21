@@ -1,3 +1,11 @@
+/* Cartes contact sur écran moyen */
+@media (min-width:560px) and (max-width:760px){
+body section#contact.contact{grid-template-columns:minmax(150px,.8fr) minmax(0,1.4fr)!important;grid-template-rows:auto auto auto!important;gap:14px 18px!important;}
+body section#contact.contact > .section-index{grid-column:1 / -1!important;grid-row:1!important;}
+body section#contact.contact > div:nth-child(2){grid-column:1 / -1!important;grid-row:2!important;}
+body section#contact.contact > .contact-note{grid-column:1!important;grid-row:3!important;}
+body section#contact.contact > .quote-card{grid-column:2!important;grid-row:3!important;}
+}
 /* Contact sur tablette */
 @media (min-width:560px) and (max-width:760px){
 section#contact.contact{grid-template-columns:minmax(150px,.8fr) minmax(0,1.4fr)!important;grid-template-rows:auto auto auto!important;gap:14px 18px!important;}
