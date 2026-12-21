@@ -335,3 +335,15 @@ footer { display: flex; align-items: center; justify-content: space-between; gap
 .intro {padding-top:clamp(60px,7vw,110px);padding-bottom:clamp(64px,7vw,110px)}
 .contact .contact-actions > div,.contact .hours-card {border-radius:10px;box-shadow:none}
 @media(max-width:760px){.gallery{grid-template-columns:minmax(0,1fr);gap:16px}.gallery-heading{grid-template-columns:1fr;gap:12px;margin-bottom:10px}.gallery .project-card>img,.gallery .comparison-images{aspect-ratio:1.8}.gallery .project-bottom{flex-direction:row;align-items:center;margin-top:auto}.hero{min-height:460px}.hero-note{max-width:90%;font-size:11px}}
+
+/* Fond de la galerie et reflets chauds */
+.gallery {
+  background: radial-gradient(ellipse at 12% 6%, rgba(216,179,119,.19), transparent 38%), radial-gradient(ellipse at 92% 43%, rgba(198,166,112,.15), transparent 34%), radial-gradient(ellipse at 28% 100%, rgba(155,162,133,.13), transparent 42%), linear-gradient(145deg,#282b25 0%,#1d211c 55%,#292c25 100%);
+  color:#f5f0e5;
+}
+.gallery .section-index,.gallery .desc,.gallery .gallery-footnote {color:#d2cbbd}
+.gallery .eyebrow {color:#dfbd83}
+.gallery .project-card {background:#30322b;color:#f5f0e5;border-color:#575345;box-shadow:0 8px 26px #0e100e38}
+.gallery .project-label,.gallery .project-bottom b {color:#e1bd83}
+.gallery .project-bottom small {color:#cbc5b7}
+.gallery .project-card:hover,.gallery .project-card:focus-visible {border-color:#b99a65;box-shadow:0 12px 32px #0e100e55}
