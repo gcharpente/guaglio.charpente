@@ -14,7 +14,7 @@ const ossaturePhotos = [
   { file: 29, caption: "Lumière et charpente à l’intérieur" },
   { file: 10, caption: "La terrasse vue par dessous" },
   { file: 5, caption: "Pose de la couverture en tuiles" },
-  { file: 8, caption: "Détail de la rive et des tuiles" },
+  { file: 8, caption: "Bas de pente avec des tuiles bâties à l’ancienne" },
   { file: 6, caption: "La toiture couvre la maison" },
   { file: 9, caption: "Préparation du porche couvert" },
   { file: 11, caption: "Le porche et sa charpente" },
